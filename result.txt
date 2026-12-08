@@ -1,0 +1,2054 @@
+S 400c000,1 miss
+L 40cd020,8 miss
+L 40cd004,4 miss eviction
+L 40cd000,4 hit
+L 400d000,4 miss eviction
+L 400d004,4 hit
+L 400d008,4 hit
+L 400d00c,4 hit
+L 400d010,4 hit
+L 400d014,4 hit
+L 400d018,4 hit
+L 400d01c,4 hit
+S 404d000,4 miss eviction
+S 404d080,4 miss
+S 404d100,4 miss
+S 404d180,4 miss
+S 404d200,4 miss
+S 404d280,4 miss
+S 404d300,4 miss
+S 404d380,4 miss
+L 400d080,4 miss eviction
+L 400d084,4 hit
+L 400d088,4 hit
+L 400d08c,4 hit
+L 400d090,4 hit
+L 400d094,4 hit
+L 400d098,4 hit
+L 400d09c,4 hit
+S 404d004,4 hit
+S 404d084,4 miss eviction
+S 404d104,4 hit
+S 404d184,4 hit
+S 404d204,4 hit
+S 404d284,4 hit
+S 404d304,4 hit
+S 404d384,4 hit
+L 400d100,4 miss eviction
+L 400d104,4 hit
+L 400d108,4 hit
+L 400d10c,4 hit
+L 400d110,4 hit
+L 400d114,4 hit
+L 400d118,4 hit
+L 400d11c,4 hit
+S 404d008,4 hit
+S 404d088,4 hit
+S 404d108,4 miss eviction
+S 404d188,4 hit
+S 404d208,4 hit
+S 404d288,4 hit
+S 404d308,4 hit
+S 404d388,4 hit
+L 400d180,4 miss eviction
+L 400d184,4 hit
+L 400d188,4 hit
+L 400d18c,4 hit
+L 400d190,4 hit
+L 400d194,4 hit
+L 400d198,4 hit
+L 400d19c,4 hit
+S 404d00c,4 hit
+S 404d08c,4 hit
+S 404d10c,4 hit
+S 404d18c,4 miss eviction
+S 404d20c,4 hit
+S 404d28c,4 hit
+S 404d30c,4 hit
+S 404d38c,4 hit
+L 400d200,4 miss eviction
+L 400d204,4 hit
+L 400d208,4 hit
+L 400d20c,4 hit
+L 400d210,4 hit
+L 400d214,4 hit
+L 400d218,4 hit
+L 400d21c,4 hit
+S 404d010,4 hit
+S 404d090,4 hit
+S 404d110,4 hit
+S 404d190,4 hit
+S 404d210,4 miss eviction
+S 404d290,4 hit
+S 404d310,4 hit
+S 404d390,4 hit
+L 400d280,4 miss eviction
+L 400d284,4 hit
+L 400d288,4 hit
+L 400d28c,4 hit
+L 400d290,4 hit
+L 400d294,4 hit
+L 400d298,4 hit
+L 400d29c,4 hit
+S 404d014,4 hit
+S 404d094,4 hit
+S 404d114,4 hit
+S 404d194,4 hit
+S 404d214,4 hit
+S 404d294,4 miss eviction
+S 404d314,4 hit
+S 404d394,4 hit
+L 400d300,4 miss eviction
+L 400d304,4 hit
+L 400d308,4 hit
+L 400d30c,4 hit
+L 400d310,4 hit
+L 400d314,4 hit
+L 400d318,4 hit
+L 400d31c,4 hit
+S 404d018,4 hit
+S 404d098,4 hit
+S 404d118,4 hit
+S 404d198,4 hit
+S 404d218,4 hit
+S 404d298,4 hit
+S 404d318,4 miss eviction
+S 404d398,4 hit
+L 400d380,4 miss eviction
+L 400d384,4 hit
+L 400d388,4 hit
+L 400d38c,4 hit
+L 400d390,4 hit
+L 400d394,4 hit
+L 400d398,4 hit
+L 400d39c,4 hit
+S 404d01c,4 hit
+S 404d09c,4 hit
+S 404d11c,4 hit
+S 404d19c,4 hit
+S 404d21c,4 hit
+S 404d29c,4 hit
+S 404d31c,4 hit
+S 404d39c,4 miss eviction
+L 400d020,4 miss eviction
+L 400d024,4 hit
+L 400d028,4 hit
+L 400d02c,4 hit
+L 400d030,4 hit
+L 400d034,4 hit
+L 400d038,4 hit
+L 400d03c,4 hit
+S 404d400,4 miss eviction
+S 404d480,4 miss eviction
+S 404d500,4 miss eviction
+S 404d580,4 miss eviction
+S 404d600,4 miss eviction
+S 404d680,4 miss eviction
+S 404d700,4 miss eviction
+S 404d780,4 miss eviction
+L 400d0a0,4 miss
+L 400d0a4,4 hit
+L 400d0a8,4 hit
+L 400d0ac,4 hit
+L 400d0b0,4 hit
+L 400d0b4,4 hit
+L 400d0b8,4 hit
+L 400d0bc,4 hit
+S 404d404,4 hit
+S 404d484,4 hit
+S 404d504,4 hit
+S 404d584,4 hit
+S 404d604,4 hit
+S 404d684,4 hit
+S 404d704,4 hit
+S 404d784,4 hit
+L 400d120,4 miss
+L 400d124,4 hit
+L 400d128,4 hit
+L 400d12c,4 hit
+L 400d130,4 hit
+L 400d134,4 hit
+L 400d138,4 hit
+L 400d13c,4 hit
+S 404d408,4 hit
+S 404d488,4 hit
+S 404d508,4 hit
+S 404d588,4 hit
+S 404d608,4 hit
+S 404d688,4 hit
+S 404d708,4 hit
+S 404d788,4 hit
+L 400d1a0,4 miss
+L 400d1a4,4 hit
+L 400d1a8,4 hit
+L 400d1ac,4 hit
+L 400d1b0,4 hit
+L 400d1b4,4 hit
+L 400d1b8,4 hit
+L 400d1bc,4 hit
+S 404d40c,4 hit
+S 404d48c,4 hit
+S 404d50c,4 hit
+S 404d58c,4 hit
+S 404d60c,4 hit
+S 404d68c,4 hit
+S 404d70c,4 hit
+S 404d78c,4 hit
+L 400d220,4 miss
+L 400d224,4 hit
+L 400d228,4 hit
+L 400d22c,4 hit
+L 400d230,4 hit
+L 400d234,4 hit
+L 400d238,4 hit
+L 400d23c,4 hit
+S 404d410,4 hit
+S 404d490,4 hit
+S 404d510,4 hit
+S 404d590,4 hit
+S 404d610,4 hit
+S 404d690,4 hit
+S 404d710,4 hit
+S 404d790,4 hit
+L 400d2a0,4 miss
+L 400d2a4,4 hit
+L 400d2a8,4 hit
+L 400d2ac,4 hit
+L 400d2b0,4 hit
+L 400d2b4,4 hit
+L 400d2b8,4 hit
+L 400d2bc,4 hit
+S 404d414,4 hit
+S 404d494,4 hit
+S 404d514,4 hit
+S 404d594,4 hit
+S 404d614,4 hit
+S 404d694,4 hit
+S 404d714,4 hit
+S 404d794,4 hit
+L 400d320,4 miss
+L 400d324,4 hit
+L 400d328,4 hit
+L 400d32c,4 hit
+L 400d330,4 hit
+L 400d334,4 hit
+L 400d338,4 hit
+L 400d33c,4 hit
+S 404d418,4 hit
+S 404d498,4 hit
+S 404d518,4 hit
+S 404d598,4 hit
+S 404d618,4 hit
+S 404d698,4 hit
+S 404d718,4 hit
+S 404d798,4 hit
+L 400d3a0,4 miss
+L 400d3a4,4 hit
+L 400d3a8,4 hit
+L 400d3ac,4 hit
+L 400d3b0,4 hit
+L 400d3b4,4 hit
+L 400d3b8,4 hit
+L 400d3bc,4 hit
+S 404d41c,4 hit
+S 404d49c,4 hit
+S 404d51c,4 hit
+S 404d59c,4 hit
+S 404d61c,4 hit
+S 404d69c,4 hit
+S 404d71c,4 hit
+S 404d79c,4 hit
+L 400d040,4 miss
+L 400d044,4 hit
+L 400d048,4 hit
+L 400d04c,4 hit
+L 400d050,4 hit
+L 400d054,4 hit
+L 400d058,4 hit
+L 400d05c,4 hit
+S 404d800,4 miss eviction
+S 404d880,4 miss eviction
+S 404d900,4 miss eviction
+S 404d980,4 miss eviction
+S 404da00,4 miss eviction
+S 404da80,4 miss eviction
+S 404db00,4 miss eviction
+S 404db80,4 miss eviction
+L 400d0c0,4 miss
+L 400d0c4,4 hit
+L 400d0c8,4 hit
+L 400d0cc,4 hit
+L 400d0d0,4 hit
+L 400d0d4,4 hit
+L 400d0d8,4 hit
+L 400d0dc,4 hit
+S 404d804,4 hit
+S 404d884,4 hit
+S 404d904,4 hit
+S 404d984,4 hit
+S 404da04,4 hit
+S 404da84,4 hit
+S 404db04,4 hit
+S 404db84,4 hit
+L 400d140,4 miss
+L 400d144,4 hit
+L 400d148,4 hit
+L 400d14c,4 hit
+L 400d150,4 hit
+L 400d154,4 hit
+L 400d158,4 hit
+L 400d15c,4 hit
+S 404d808,4 hit
+S 404d888,4 hit
+S 404d908,4 hit
+S 404d988,4 hit
+S 404da08,4 hit
+S 404da88,4 hit
+S 404db08,4 hit
+S 404db88,4 hit
+L 400d1c0,4 miss
+L 400d1c4,4 hit
+L 400d1c8,4 hit
+L 400d1cc,4 hit
+L 400d1d0,4 hit
+L 400d1d4,4 hit
+L 400d1d8,4 hit
+L 400d1dc,4 hit
+S 404d80c,4 hit
+S 404d88c,4 hit
+S 404d90c,4 hit
+S 404d98c,4 hit
+S 404da0c,4 hit
+S 404da8c,4 hit
+S 404db0c,4 hit
+S 404db8c,4 hit
+L 400d240,4 miss
+L 400d244,4 hit
+L 400d248,4 hit
+L 400d24c,4 hit
+L 400d250,4 hit
+L 400d254,4 hit
+L 400d258,4 hit
+L 400d25c,4 hit
+S 404d810,4 hit
+S 404d890,4 hit
+S 404d910,4 hit
+S 404d990,4 hit
+S 404da10,4 hit
+S 404da90,4 hit
+S 404db10,4 hit
+S 404db90,4 hit
+L 400d2c0,4 miss
+L 400d2c4,4 hit
+L 400d2c8,4 hit
+L 400d2cc,4 hit
+L 400d2d0,4 hit
+L 400d2d4,4 hit
+L 400d2d8,4 hit
+L 400d2dc,4 hit
+S 404d814,4 hit
+S 404d894,4 hit
+S 404d914,4 hit
+S 404d994,4 hit
+S 404da14,4 hit
+S 404da94,4 hit
+S 404db14,4 hit
+S 404db94,4 hit
+L 400d340,4 miss
+L 400d344,4 hit
+L 400d348,4 hit
+L 400d34c,4 hit
+L 400d350,4 hit
+L 400d354,4 hit
+L 400d358,4 hit
+L 400d35c,4 hit
+S 404d818,4 hit
+S 404d898,4 hit
+S 404d918,4 hit
+S 404d998,4 hit
+S 404da18,4 hit
+S 404da98,4 hit
+S 404db18,4 hit
+S 404db98,4 hit
+L 400d3c0,4 miss
+L 400d3c4,4 hit
+L 400d3c8,4 hit
+L 400d3cc,4 hit
+L 400d3d0,4 hit
+L 400d3d4,4 hit
+L 400d3d8,4 hit
+L 400d3dc,4 hit
+S 404d81c,4 hit
+S 404d89c,4 hit
+S 404d91c,4 hit
+S 404d99c,4 hit
+S 404da1c,4 hit
+S 404da9c,4 hit
+S 404db1c,4 hit
+S 404db9c,4 hit
+L 400d060,4 miss
+L 400d064,4 hit
+L 400d068,4 hit
+L 400d06c,4 hit
+L 400d070,4 hit
+L 400d074,4 hit
+L 400d078,4 hit
+L 400d07c,4 hit
+S 404dc00,4 miss eviction
+S 404dc80,4 miss eviction
+S 404dd00,4 miss eviction
+S 404dd80,4 miss eviction
+S 404de00,4 miss eviction
+S 404de80,4 miss eviction
+S 404df00,4 miss eviction
+S 404df80,4 miss eviction
+L 400d0e0,4 miss
+L 400d0e4,4 hit
+L 400d0e8,4 hit
+L 400d0ec,4 hit
+L 400d0f0,4 hit
+L 400d0f4,4 hit
+L 400d0f8,4 hit
+L 400d0fc,4 hit
+S 404dc04,4 hit
+S 404dc84,4 hit
+S 404dd04,4 hit
+S 404dd84,4 hit
+S 404de04,4 hit
+S 404de84,4 hit
+S 404df04,4 hit
+S 404df84,4 hit
+L 400d160,4 miss
+L 400d164,4 hit
+L 400d168,4 hit
+L 400d16c,4 hit
+L 400d170,4 hit
+L 400d174,4 hit
+L 400d178,4 hit
+L 400d17c,4 hit
+S 404dc08,4 hit
+S 404dc88,4 hit
+S 404dd08,4 hit
+S 404dd88,4 hit
+S 404de08,4 hit
+S 404de88,4 hit
+S 404df08,4 hit
+S 404df88,4 hit
+L 400d1e0,4 miss
+L 400d1e4,4 hit
+L 400d1e8,4 hit
+L 400d1ec,4 hit
+L 400d1f0,4 hit
+L 400d1f4,4 hit
+L 400d1f8,4 hit
+L 400d1fc,4 hit
+S 404dc0c,4 hit
+S 404dc8c,4 hit
+S 404dd0c,4 hit
+S 404dd8c,4 hit
+S 404de0c,4 hit
+S 404de8c,4 hit
+S 404df0c,4 hit
+S 404df8c,4 hit
+L 400d260,4 miss
+L 400d264,4 hit
+L 400d268,4 hit
+L 400d26c,4 hit
+L 400d270,4 hit
+L 400d274,4 hit
+L 400d278,4 hit
+L 400d27c,4 hit
+S 404dc10,4 hit
+S 404dc90,4 hit
+S 404dd10,4 hit
+S 404dd90,4 hit
+S 404de10,4 hit
+S 404de90,4 hit
+S 404df10,4 hit
+S 404df90,4 hit
+L 400d2e0,4 miss
+L 400d2e4,4 hit
+L 400d2e8,4 hit
+L 400d2ec,4 hit
+L 400d2f0,4 hit
+L 400d2f4,4 hit
+L 400d2f8,4 hit
+L 400d2fc,4 hit
+S 404dc14,4 hit
+S 404dc94,4 hit
+S 404dd14,4 hit
+S 404dd94,4 hit
+S 404de14,4 hit
+S 404de94,4 hit
+S 404df14,4 hit
+S 404df94,4 hit
+L 400d360,4 miss
+L 400d364,4 hit
+L 400d368,4 hit
+L 400d36c,4 hit
+L 400d370,4 hit
+L 400d374,4 hit
+L 400d378,4 hit
+L 400d37c,4 hit
+S 404dc18,4 hit
+S 404dc98,4 hit
+S 404dd18,4 hit
+S 404dd98,4 hit
+S 404de18,4 hit
+S 404de98,4 hit
+S 404df18,4 hit
+S 404df98,4 hit
+L 400d3e0,4 miss
+L 400d3e4,4 hit
+L 400d3e8,4 hit
+L 400d3ec,4 hit
+L 400d3f0,4 hit
+L 400d3f4,4 hit
+L 400d3f8,4 hit
+L 400d3fc,4 hit
+S 404dc1c,4 hit
+S 404dc9c,4 hit
+S 404dd1c,4 hit
+S 404dd9c,4 hit
+S 404de1c,4 hit
+S 404de9c,4 hit
+S 404df1c,4 hit
+S 404df9c,4 hit
+L 400d400,4 miss eviction
+L 400d404,4 hit
+L 400d408,4 hit
+L 400d40c,4 hit
+L 400d410,4 hit
+L 400d414,4 hit
+L 400d418,4 hit
+L 400d41c,4 hit
+S 404d020,4 miss eviction
+S 404d0a0,4 miss eviction
+S 404d120,4 miss eviction
+S 404d1a0,4 miss eviction
+S 404d220,4 miss eviction
+S 404d2a0,4 miss eviction
+S 404d320,4 miss eviction
+S 404d3a0,4 miss eviction
+L 400d480,4 miss eviction
+L 400d484,4 hit
+L 400d488,4 hit
+L 400d48c,4 hit
+L 400d490,4 hit
+L 400d494,4 hit
+L 400d498,4 hit
+L 400d49c,4 hit
+S 404d024,4 hit
+S 404d0a4,4 hit
+S 404d124,4 hit
+S 404d1a4,4 hit
+S 404d224,4 hit
+S 404d2a4,4 hit
+S 404d324,4 hit
+S 404d3a4,4 hit
+L 400d500,4 miss eviction
+L 400d504,4 hit
+L 400d508,4 hit
+L 400d50c,4 hit
+L 400d510,4 hit
+L 400d514,4 hit
+L 400d518,4 hit
+L 400d51c,4 hit
+S 404d028,4 hit
+S 404d0a8,4 hit
+S 404d128,4 hit
+S 404d1a8,4 hit
+S 404d228,4 hit
+S 404d2a8,4 hit
+S 404d328,4 hit
+S 404d3a8,4 hit
+L 400d580,4 miss eviction
+L 400d584,4 hit
+L 400d588,4 hit
+L 400d58c,4 hit
+L 400d590,4 hit
+L 400d594,4 hit
+L 400d598,4 hit
+L 400d59c,4 hit
+S 404d02c,4 hit
+S 404d0ac,4 hit
+S 404d12c,4 hit
+S 404d1ac,4 hit
+S 404d22c,4 hit
+S 404d2ac,4 hit
+S 404d32c,4 hit
+S 404d3ac,4 hit
+L 400d600,4 miss eviction
+L 400d604,4 hit
+L 400d608,4 hit
+L 400d60c,4 hit
+L 400d610,4 hit
+L 400d614,4 hit
+L 400d618,4 hit
+L 400d61c,4 hit
+S 404d030,4 hit
+S 404d0b0,4 hit
+S 404d130,4 hit
+S 404d1b0,4 hit
+S 404d230,4 hit
+S 404d2b0,4 hit
+S 404d330,4 hit
+S 404d3b0,4 hit
+L 400d680,4 miss eviction
+L 400d684,4 hit
+L 400d688,4 hit
+L 400d68c,4 hit
+L 400d690,4 hit
+L 400d694,4 hit
+L 400d698,4 hit
+L 400d69c,4 hit
+S 404d034,4 hit
+S 404d0b4,4 hit
+S 404d134,4 hit
+S 404d1b4,4 hit
+S 404d234,4 hit
+S 404d2b4,4 hit
+S 404d334,4 hit
+S 404d3b4,4 hit
+L 400d700,4 miss eviction
+L 400d704,4 hit
+L 400d708,4 hit
+L 400d70c,4 hit
+L 400d710,4 hit
+L 400d714,4 hit
+L 400d718,4 hit
+L 400d71c,4 hit
+S 404d038,4 hit
+S 404d0b8,4 hit
+S 404d138,4 hit
+S 404d1b8,4 hit
+S 404d238,4 hit
+S 404d2b8,4 hit
+S 404d338,4 hit
+S 404d3b8,4 hit
+L 400d780,4 miss eviction
+L 400d784,4 hit
+L 400d788,4 hit
+L 400d78c,4 hit
+L 400d790,4 hit
+L 400d794,4 hit
+L 400d798,4 hit
+L 400d79c,4 hit
+S 404d03c,4 hit
+S 404d0bc,4 hit
+S 404d13c,4 hit
+S 404d1bc,4 hit
+S 404d23c,4 hit
+S 404d2bc,4 hit
+S 404d33c,4 hit
+S 404d3bc,4 hit
+L 400d420,4 miss eviction
+L 400d424,4 hit
+L 400d428,4 hit
+L 400d42c,4 hit
+L 400d430,4 hit
+L 400d434,4 hit
+L 400d438,4 hit
+L 400d43c,4 hit
+S 404d420,4 miss eviction
+S 404d4a0,4 miss eviction
+S 404d520,4 miss eviction
+S 404d5a0,4 miss eviction
+S 404d620,4 miss eviction
+S 404d6a0,4 miss eviction
+S 404d720,4 miss eviction
+S 404d7a0,4 miss eviction
+L 400d4a0,4 miss eviction
+L 400d4a4,4 hit
+L 400d4a8,4 hit
+L 400d4ac,4 hit
+L 400d4b0,4 hit
+L 400d4b4,4 hit
+L 400d4b8,4 hit
+L 400d4bc,4 hit
+S 404d424,4 hit
+S 404d4a4,4 miss eviction
+S 404d524,4 hit
+S 404d5a4,4 hit
+S 404d624,4 hit
+S 404d6a4,4 hit
+S 404d724,4 hit
+S 404d7a4,4 hit
+L 400d520,4 miss eviction
+L 400d524,4 hit
+L 400d528,4 hit
+L 400d52c,4 hit
+L 400d530,4 hit
+L 400d534,4 hit
+L 400d538,4 hit
+L 400d53c,4 hit
+S 404d428,4 hit
+S 404d4a8,4 hit
+S 404d528,4 miss eviction
+S 404d5a8,4 hit
+S 404d628,4 hit
+S 404d6a8,4 hit
+S 404d728,4 hit
+S 404d7a8,4 hit
+L 400d5a0,4 miss eviction
+L 400d5a4,4 hit
+L 400d5a8,4 hit
+L 400d5ac,4 hit
+L 400d5b0,4 hit
+L 400d5b4,4 hit
+L 400d5b8,4 hit
+L 400d5bc,4 hit
+S 404d42c,4 hit
+S 404d4ac,4 hit
+S 404d52c,4 hit
+S 404d5ac,4 miss eviction
+S 404d62c,4 hit
+S 404d6ac,4 hit
+S 404d72c,4 hit
+S 404d7ac,4 hit
+L 400d620,4 miss eviction
+L 400d624,4 hit
+L 400d628,4 hit
+L 400d62c,4 hit
+L 400d630,4 hit
+L 400d634,4 hit
+L 400d638,4 hit
+L 400d63c,4 hit
+S 404d430,4 hit
+S 404d4b0,4 hit
+S 404d530,4 hit
+S 404d5b0,4 hit
+S 404d630,4 miss eviction
+S 404d6b0,4 hit
+S 404d730,4 hit
+S 404d7b0,4 hit
+L 400d6a0,4 miss eviction
+L 400d6a4,4 hit
+L 400d6a8,4 hit
+L 400d6ac,4 hit
+L 400d6b0,4 hit
+L 400d6b4,4 hit
+L 400d6b8,4 hit
+L 400d6bc,4 hit
+S 404d434,4 hit
+S 404d4b4,4 hit
+S 404d534,4 hit
+S 404d5b4,4 hit
+S 404d634,4 hit
+S 404d6b4,4 miss eviction
+S 404d734,4 hit
+S 404d7b4,4 hit
+L 400d720,4 miss eviction
+L 400d724,4 hit
+L 400d728,4 hit
+L 400d72c,4 hit
+L 400d730,4 hit
+L 400d734,4 hit
+L 400d738,4 hit
+L 400d73c,4 hit
+S 404d438,4 hit
+S 404d4b8,4 hit
+S 404d538,4 hit
+S 404d5b8,4 hit
+S 404d638,4 hit
+S 404d6b8,4 hit
+S 404d738,4 miss eviction
+S 404d7b8,4 hit
+L 400d7a0,4 miss eviction
+L 400d7a4,4 hit
+L 400d7a8,4 hit
+L 400d7ac,4 hit
+L 400d7b0,4 hit
+L 400d7b4,4 hit
+L 400d7b8,4 hit
+L 400d7bc,4 hit
+S 404d43c,4 hit
+S 404d4bc,4 hit
+S 404d53c,4 hit
+S 404d5bc,4 hit
+S 404d63c,4 hit
+S 404d6bc,4 hit
+S 404d73c,4 hit
+S 404d7bc,4 miss eviction
+L 400d440,4 miss eviction
+L 400d444,4 hit
+L 400d448,4 hit
+L 400d44c,4 hit
+L 400d450,4 hit
+L 400d454,4 hit
+L 400d458,4 hit
+L 400d45c,4 hit
+S 404d820,4 miss eviction
+S 404d8a0,4 miss eviction
+S 404d920,4 miss eviction
+S 404d9a0,4 miss eviction
+S 404da20,4 miss eviction
+S 404daa0,4 miss eviction
+S 404db20,4 miss eviction
+S 404dba0,4 miss eviction
+L 400d4c0,4 miss eviction
+L 400d4c4,4 hit
+L 400d4c8,4 hit
+L 400d4cc,4 hit
+L 400d4d0,4 hit
+L 400d4d4,4 hit
+L 400d4d8,4 hit
+L 400d4dc,4 hit
+S 404d824,4 hit
+S 404d8a4,4 hit
+S 404d924,4 hit
+S 404d9a4,4 hit
+S 404da24,4 hit
+S 404daa4,4 hit
+S 404db24,4 hit
+S 404dba4,4 hit
+L 400d540,4 miss eviction
+L 400d544,4 hit
+L 400d548,4 hit
+L 400d54c,4 hit
+L 400d550,4 hit
+L 400d554,4 hit
+L 400d558,4 hit
+L 400d55c,4 hit
+S 404d828,4 hit
+S 404d8a8,4 hit
+S 404d928,4 hit
+S 404d9a8,4 hit
+S 404da28,4 hit
+S 404daa8,4 hit
+S 404db28,4 hit
+S 404dba8,4 hit
+L 400d5c0,4 miss eviction
+L 400d5c4,4 hit
+L 400d5c8,4 hit
+L 400d5cc,4 hit
+L 400d5d0,4 hit
+L 400d5d4,4 hit
+L 400d5d8,4 hit
+L 400d5dc,4 hit
+S 404d82c,4 hit
+S 404d8ac,4 hit
+S 404d92c,4 hit
+S 404d9ac,4 hit
+S 404da2c,4 hit
+S 404daac,4 hit
+S 404db2c,4 hit
+S 404dbac,4 hit
+L 400d640,4 miss eviction
+L 400d644,4 hit
+L 400d648,4 hit
+L 400d64c,4 hit
+L 400d650,4 hit
+L 400d654,4 hit
+L 400d658,4 hit
+L 400d65c,4 hit
+S 404d830,4 hit
+S 404d8b0,4 hit
+S 404d930,4 hit
+S 404d9b0,4 hit
+S 404da30,4 hit
+S 404dab0,4 hit
+S 404db30,4 hit
+S 404dbb0,4 hit
+L 400d6c0,4 miss eviction
+L 400d6c4,4 hit
+L 400d6c8,4 hit
+L 400d6cc,4 hit
+L 400d6d0,4 hit
+L 400d6d4,4 hit
+L 400d6d8,4 hit
+L 400d6dc,4 hit
+S 404d834,4 hit
+S 404d8b4,4 hit
+S 404d934,4 hit
+S 404d9b4,4 hit
+S 404da34,4 hit
+S 404dab4,4 hit
+S 404db34,4 hit
+S 404dbb4,4 hit
+L 400d740,4 miss eviction
+L 400d744,4 hit
+L 400d748,4 hit
+L 400d74c,4 hit
+L 400d750,4 hit
+L 400d754,4 hit
+L 400d758,4 hit
+L 400d75c,4 hit
+S 404d838,4 hit
+S 404d8b8,4 hit
+S 404d938,4 hit
+S 404d9b8,4 hit
+S 404da38,4 hit
+S 404dab8,4 hit
+S 404db38,4 hit
+S 404dbb8,4 hit
+L 400d7c0,4 miss eviction
+L 400d7c4,4 hit
+L 400d7c8,4 hit
+L 400d7cc,4 hit
+L 400d7d0,4 hit
+L 400d7d4,4 hit
+L 400d7d8,4 hit
+L 400d7dc,4 hit
+S 404d83c,4 hit
+S 404d8bc,4 hit
+S 404d93c,4 hit
+S 404d9bc,4 hit
+S 404da3c,4 hit
+S 404dabc,4 hit
+S 404db3c,4 hit
+S 404dbbc,4 hit
+L 400d460,4 miss eviction
+L 400d464,4 hit
+L 400d468,4 hit
+L 400d46c,4 hit
+L 400d470,4 hit
+L 400d474,4 hit
+L 400d478,4 hit
+L 400d47c,4 hit
+S 404dc20,4 miss eviction
+S 404dca0,4 miss eviction
+S 404dd20,4 miss eviction
+S 404dda0,4 miss eviction
+S 404de20,4 miss eviction
+S 404dea0,4 miss eviction
+S 404df20,4 miss eviction
+S 404dfa0,4 miss eviction
+L 400d4e0,4 miss eviction
+L 400d4e4,4 hit
+L 400d4e8,4 hit
+L 400d4ec,4 hit
+L 400d4f0,4 hit
+L 400d4f4,4 hit
+L 400d4f8,4 hit
+L 400d4fc,4 hit
+S 404dc24,4 hit
+S 404dca4,4 hit
+S 404dd24,4 hit
+S 404dda4,4 hit
+S 404de24,4 hit
+S 404dea4,4 hit
+S 404df24,4 hit
+S 404dfa4,4 hit
+L 400d560,4 miss eviction
+L 400d564,4 hit
+L 400d568,4 hit
+L 400d56c,4 hit
+L 400d570,4 hit
+L 400d574,4 hit
+L 400d578,4 hit
+L 400d57c,4 hit
+S 404dc28,4 hit
+S 404dca8,4 hit
+S 404dd28,4 hit
+S 404dda8,4 hit
+S 404de28,4 hit
+S 404dea8,4 hit
+S 404df28,4 hit
+S 404dfa8,4 hit
+L 400d5e0,4 miss eviction
+L 400d5e4,4 hit
+L 400d5e8,4 hit
+L 400d5ec,4 hit
+L 400d5f0,4 hit
+L 400d5f4,4 hit
+L 400d5f8,4 hit
+L 400d5fc,4 hit
+S 404dc2c,4 hit
+S 404dcac,4 hit
+S 404dd2c,4 hit
+S 404ddac,4 hit
+S 404de2c,4 hit
+S 404deac,4 hit
+S 404df2c,4 hit
+S 404dfac,4 hit
+L 400d660,4 miss eviction
+L 400d664,4 hit
+L 400d668,4 hit
+L 400d66c,4 hit
+L 400d670,4 hit
+L 400d674,4 hit
+L 400d678,4 hit
+L 400d67c,4 hit
+S 404dc30,4 hit
+S 404dcb0,4 hit
+S 404dd30,4 hit
+S 404ddb0,4 hit
+S 404de30,4 hit
+S 404deb0,4 hit
+S 404df30,4 hit
+S 404dfb0,4 hit
+L 400d6e0,4 miss eviction
+L 400d6e4,4 hit
+L 400d6e8,4 hit
+L 400d6ec,4 hit
+L 400d6f0,4 hit
+L 400d6f4,4 hit
+L 400d6f8,4 hit
+L 400d6fc,4 hit
+S 404dc34,4 hit
+S 404dcb4,4 hit
+S 404dd34,4 hit
+S 404ddb4,4 hit
+S 404de34,4 hit
+S 404deb4,4 hit
+S 404df34,4 hit
+S 404dfb4,4 hit
+L 400d760,4 miss eviction
+L 400d764,4 hit
+L 400d768,4 hit
+L 400d76c,4 hit
+L 400d770,4 hit
+L 400d774,4 hit
+L 400d778,4 hit
+L 400d77c,4 hit
+S 404dc38,4 hit
+S 404dcb8,4 hit
+S 404dd38,4 hit
+S 404ddb8,4 hit
+S 404de38,4 hit
+S 404deb8,4 hit
+S 404df38,4 hit
+S 404dfb8,4 hit
+L 400d7e0,4 miss eviction
+L 400d7e4,4 hit
+L 400d7e8,4 hit
+L 400d7ec,4 hit
+L 400d7f0,4 hit
+L 400d7f4,4 hit
+L 400d7f8,4 hit
+L 400d7fc,4 hit
+S 404dc3c,4 hit
+S 404dcbc,4 hit
+S 404dd3c,4 hit
+S 404ddbc,4 hit
+S 404de3c,4 hit
+S 404debc,4 hit
+S 404df3c,4 hit
+S 404dfbc,4 hit
+L 400d800,4 miss eviction
+L 400d804,4 hit
+L 400d808,4 hit
+L 400d80c,4 hit
+L 400d810,4 hit
+L 400d814,4 hit
+L 400d818,4 hit
+L 400d81c,4 hit
+S 404d040,4 miss eviction
+S 404d0c0,4 miss eviction
+S 404d140,4 miss eviction
+S 404d1c0,4 miss eviction
+S 404d240,4 miss eviction
+S 404d2c0,4 miss eviction
+S 404d340,4 miss eviction
+S 404d3c0,4 miss eviction
+L 400d880,4 miss eviction
+L 400d884,4 hit
+L 400d888,4 hit
+L 400d88c,4 hit
+L 400d890,4 hit
+L 400d894,4 hit
+L 400d898,4 hit
+L 400d89c,4 hit
+S 404d044,4 hit
+S 404d0c4,4 hit
+S 404d144,4 hit
+S 404d1c4,4 hit
+S 404d244,4 hit
+S 404d2c4,4 hit
+S 404d344,4 hit
+S 404d3c4,4 hit
+L 400d900,4 miss eviction
+L 400d904,4 hit
+L 400d908,4 hit
+L 400d90c,4 hit
+L 400d910,4 hit
+L 400d914,4 hit
+L 400d918,4 hit
+L 400d91c,4 hit
+S 404d048,4 hit
+S 404d0c8,4 hit
+S 404d148,4 hit
+S 404d1c8,4 hit
+S 404d248,4 hit
+S 404d2c8,4 hit
+S 404d348,4 hit
+S 404d3c8,4 hit
+L 400d980,4 miss eviction
+L 400d984,4 hit
+L 400d988,4 hit
+L 400d98c,4 hit
+L 400d990,4 hit
+L 400d994,4 hit
+L 400d998,4 hit
+L 400d99c,4 hit
+S 404d04c,4 hit
+S 404d0cc,4 hit
+S 404d14c,4 hit
+S 404d1cc,4 hit
+S 404d24c,4 hit
+S 404d2cc,4 hit
+S 404d34c,4 hit
+S 404d3cc,4 hit
+L 400da00,4 miss eviction
+L 400da04,4 hit
+L 400da08,4 hit
+L 400da0c,4 hit
+L 400da10,4 hit
+L 400da14,4 hit
+L 400da18,4 hit
+L 400da1c,4 hit
+S 404d050,4 hit
+S 404d0d0,4 hit
+S 404d150,4 hit
+S 404d1d0,4 hit
+S 404d250,4 hit
+S 404d2d0,4 hit
+S 404d350,4 hit
+S 404d3d0,4 hit
+L 400da80,4 miss eviction
+L 400da84,4 hit
+L 400da88,4 hit
+L 400da8c,4 hit
+L 400da90,4 hit
+L 400da94,4 hit
+L 400da98,4 hit
+L 400da9c,4 hit
+S 404d054,4 hit
+S 404d0d4,4 hit
+S 404d154,4 hit
+S 404d1d4,4 hit
+S 404d254,4 hit
+S 404d2d4,4 hit
+S 404d354,4 hit
+S 404d3d4,4 hit
+L 400db00,4 miss eviction
+L 400db04,4 hit
+L 400db08,4 hit
+L 400db0c,4 hit
+L 400db10,4 hit
+L 400db14,4 hit
+L 400db18,4 hit
+L 400db1c,4 hit
+S 404d058,4 hit
+S 404d0d8,4 hit
+S 404d158,4 hit
+S 404d1d8,4 hit
+S 404d258,4 hit
+S 404d2d8,4 hit
+S 404d358,4 hit
+S 404d3d8,4 hit
+L 400db80,4 miss eviction
+L 400db84,4 hit
+L 400db88,4 hit
+L 400db8c,4 hit
+L 400db90,4 hit
+L 400db94,4 hit
+L 400db98,4 hit
+L 400db9c,4 hit
+S 404d05c,4 hit
+S 404d0dc,4 hit
+S 404d15c,4 hit
+S 404d1dc,4 hit
+S 404d25c,4 hit
+S 404d2dc,4 hit
+S 404d35c,4 hit
+S 404d3dc,4 hit
+L 400d820,4 miss eviction
+L 400d824,4 hit
+L 400d828,4 hit
+L 400d82c,4 hit
+L 400d830,4 hit
+L 400d834,4 hit
+L 400d838,4 hit
+L 400d83c,4 hit
+S 404d440,4 miss eviction
+S 404d4c0,4 miss eviction
+S 404d540,4 miss eviction
+S 404d5c0,4 miss eviction
+S 404d640,4 miss eviction
+S 404d6c0,4 miss eviction
+S 404d740,4 miss eviction
+S 404d7c0,4 miss eviction
+L 400d8a0,4 miss eviction
+L 400d8a4,4 hit
+L 400d8a8,4 hit
+L 400d8ac,4 hit
+L 400d8b0,4 hit
+L 400d8b4,4 hit
+L 400d8b8,4 hit
+L 400d8bc,4 hit
+S 404d444,4 hit
+S 404d4c4,4 hit
+S 404d544,4 hit
+S 404d5c4,4 hit
+S 404d644,4 hit
+S 404d6c4,4 hit
+S 404d744,4 hit
+S 404d7c4,4 hit
+L 400d920,4 miss eviction
+L 400d924,4 hit
+L 400d928,4 hit
+L 400d92c,4 hit
+L 400d930,4 hit
+L 400d934,4 hit
+L 400d938,4 hit
+L 400d93c,4 hit
+S 404d448,4 hit
+S 404d4c8,4 hit
+S 404d548,4 hit
+S 404d5c8,4 hit
+S 404d648,4 hit
+S 404d6c8,4 hit
+S 404d748,4 hit
+S 404d7c8,4 hit
+L 400d9a0,4 miss eviction
+L 400d9a4,4 hit
+L 400d9a8,4 hit
+L 400d9ac,4 hit
+L 400d9b0,4 hit
+L 400d9b4,4 hit
+L 400d9b8,4 hit
+L 400d9bc,4 hit
+S 404d44c,4 hit
+S 404d4cc,4 hit
+S 404d54c,4 hit
+S 404d5cc,4 hit
+S 404d64c,4 hit
+S 404d6cc,4 hit
+S 404d74c,4 hit
+S 404d7cc,4 hit
+L 400da20,4 miss eviction
+L 400da24,4 hit
+L 400da28,4 hit
+L 400da2c,4 hit
+L 400da30,4 hit
+L 400da34,4 hit
+L 400da38,4 hit
+L 400da3c,4 hit
+S 404d450,4 hit
+S 404d4d0,4 hit
+S 404d550,4 hit
+S 404d5d0,4 hit
+S 404d650,4 hit
+S 404d6d0,4 hit
+S 404d750,4 hit
+S 404d7d0,4 hit
+L 400daa0,4 miss eviction
+L 400daa4,4 hit
+L 400daa8,4 hit
+L 400daac,4 hit
+L 400dab0,4 hit
+L 400dab4,4 hit
+L 400dab8,4 hit
+L 400dabc,4 hit
+S 404d454,4 hit
+S 404d4d4,4 hit
+S 404d554,4 hit
+S 404d5d4,4 hit
+S 404d654,4 hit
+S 404d6d4,4 hit
+S 404d754,4 hit
+S 404d7d4,4 hit
+L 400db20,4 miss eviction
+L 400db24,4 hit
+L 400db28,4 hit
+L 400db2c,4 hit
+L 400db30,4 hit
+L 400db34,4 hit
+L 400db38,4 hit
+L 400db3c,4 hit
+S 404d458,4 hit
+S 404d4d8,4 hit
+S 404d558,4 hit
+S 404d5d8,4 hit
+S 404d658,4 hit
+S 404d6d8,4 hit
+S 404d758,4 hit
+S 404d7d8,4 hit
+L 400dba0,4 miss eviction
+L 400dba4,4 hit
+L 400dba8,4 hit
+L 400dbac,4 hit
+L 400dbb0,4 hit
+L 400dbb4,4 hit
+L 400dbb8,4 hit
+L 400dbbc,4 hit
+S 404d45c,4 hit
+S 404d4dc,4 hit
+S 404d55c,4 hit
+S 404d5dc,4 hit
+S 404d65c,4 hit
+S 404d6dc,4 hit
+S 404d75c,4 hit
+S 404d7dc,4 hit
+L 400d840,4 miss eviction
+L 400d844,4 hit
+L 400d848,4 hit
+L 400d84c,4 hit
+L 400d850,4 hit
+L 400d854,4 hit
+L 400d858,4 hit
+L 400d85c,4 hit
+S 404d840,4 miss eviction
+S 404d8c0,4 miss eviction
+S 404d940,4 miss eviction
+S 404d9c0,4 miss eviction
+S 404da40,4 miss eviction
+S 404dac0,4 miss eviction
+S 404db40,4 miss eviction
+S 404dbc0,4 miss eviction
+L 400d8c0,4 miss eviction
+L 400d8c4,4 hit
+L 400d8c8,4 hit
+L 400d8cc,4 hit
+L 400d8d0,4 hit
+L 400d8d4,4 hit
+L 400d8d8,4 hit
+L 400d8dc,4 hit
+S 404d844,4 hit
+S 404d8c4,4 miss eviction
+S 404d944,4 hit
+S 404d9c4,4 hit
+S 404da44,4 hit
+S 404dac4,4 hit
+S 404db44,4 hit
+S 404dbc4,4 hit
+L 400d940,4 miss eviction
+L 400d944,4 hit
+L 400d948,4 hit
+L 400d94c,4 hit
+L 400d950,4 hit
+L 400d954,4 hit
+L 400d958,4 hit
+L 400d95c,4 hit
+S 404d848,4 hit
+S 404d8c8,4 hit
+S 404d948,4 miss eviction
+S 404d9c8,4 hit
+S 404da48,4 hit
+S 404dac8,4 hit
+S 404db48,4 hit
+S 404dbc8,4 hit
+L 400d9c0,4 miss eviction
+L 400d9c4,4 hit
+L 400d9c8,4 hit
+L 400d9cc,4 hit
+L 400d9d0,4 hit
+L 400d9d4,4 hit
+L 400d9d8,4 hit
+L 400d9dc,4 hit
+S 404d84c,4 hit
+S 404d8cc,4 hit
+S 404d94c,4 hit
+S 404d9cc,4 miss eviction
+S 404da4c,4 hit
+S 404dacc,4 hit
+S 404db4c,4 hit
+S 404dbcc,4 hit
+L 400da40,4 miss eviction
+L 400da44,4 hit
+L 400da48,4 hit
+L 400da4c,4 hit
+L 400da50,4 hit
+L 400da54,4 hit
+L 400da58,4 hit
+L 400da5c,4 hit
+S 404d850,4 hit
+S 404d8d0,4 hit
+S 404d950,4 hit
+S 404d9d0,4 hit
+S 404da50,4 miss eviction
+S 404dad0,4 hit
+S 404db50,4 hit
+S 404dbd0,4 hit
+L 400dac0,4 miss eviction
+L 400dac4,4 hit
+L 400dac8,4 hit
+L 400dacc,4 hit
+L 400dad0,4 hit
+L 400dad4,4 hit
+L 400dad8,4 hit
+L 400dadc,4 hit
+S 404d854,4 hit
+S 404d8d4,4 hit
+S 404d954,4 hit
+S 404d9d4,4 hit
+S 404da54,4 hit
+S 404dad4,4 miss eviction
+S 404db54,4 hit
+S 404dbd4,4 hit
+L 400db40,4 miss eviction
+L 400db44,4 hit
+L 400db48,4 hit
+L 400db4c,4 hit
+L 400db50,4 hit
+L 400db54,4 hit
+L 400db58,4 hit
+L 400db5c,4 hit
+S 404d858,4 hit
+S 404d8d8,4 hit
+S 404d958,4 hit
+S 404d9d8,4 hit
+S 404da58,4 hit
+S 404dad8,4 hit
+S 404db58,4 miss eviction
+S 404dbd8,4 hit
+L 400dbc0,4 miss eviction
+L 400dbc4,4 hit
+L 400dbc8,4 hit
+L 400dbcc,4 hit
+L 400dbd0,4 hit
+L 400dbd4,4 hit
+L 400dbd8,4 hit
+L 400dbdc,4 hit
+S 404d85c,4 hit
+S 404d8dc,4 hit
+S 404d95c,4 hit
+S 404d9dc,4 hit
+S 404da5c,4 hit
+S 404dadc,4 hit
+S 404db5c,4 hit
+S 404dbdc,4 miss eviction
+L 400d860,4 miss eviction
+L 400d864,4 hit
+L 400d868,4 hit
+L 400d86c,4 hit
+L 400d870,4 hit
+L 400d874,4 hit
+L 400d878,4 hit
+L 400d87c,4 hit
+S 404dc40,4 miss eviction
+S 404dcc0,4 miss eviction
+S 404dd40,4 miss eviction
+S 404ddc0,4 miss eviction
+S 404de40,4 miss eviction
+S 404dec0,4 miss eviction
+S 404df40,4 miss eviction
+S 404dfc0,4 miss eviction
+L 400d8e0,4 miss eviction
+L 400d8e4,4 hit
+L 400d8e8,4 hit
+L 400d8ec,4 hit
+L 400d8f0,4 hit
+L 400d8f4,4 hit
+L 400d8f8,4 hit
+L 400d8fc,4 hit
+S 404dc44,4 hit
+S 404dcc4,4 hit
+S 404dd44,4 hit
+S 404ddc4,4 hit
+S 404de44,4 hit
+S 404dec4,4 hit
+S 404df44,4 hit
+S 404dfc4,4 hit
+L 400d960,4 miss eviction
+L 400d964,4 hit
+L 400d968,4 hit
+L 400d96c,4 hit
+L 400d970,4 hit
+L 400d974,4 hit
+L 400d978,4 hit
+L 400d97c,4 hit
+S 404dc48,4 hit
+S 404dcc8,4 hit
+S 404dd48,4 hit
+S 404ddc8,4 hit
+S 404de48,4 hit
+S 404dec8,4 hit
+S 404df48,4 hit
+S 404dfc8,4 hit
+L 400d9e0,4 miss eviction
+L 400d9e4,4 hit
+L 400d9e8,4 hit
+L 400d9ec,4 hit
+L 400d9f0,4 hit
+L 400d9f4,4 hit
+L 400d9f8,4 hit
+L 400d9fc,4 hit
+S 404dc4c,4 hit
+S 404dccc,4 hit
+S 404dd4c,4 hit
+S 404ddcc,4 hit
+S 404de4c,4 hit
+S 404decc,4 hit
+S 404df4c,4 hit
+S 404dfcc,4 hit
+L 400da60,4 miss eviction
+L 400da64,4 hit
+L 400da68,4 hit
+L 400da6c,4 hit
+L 400da70,4 hit
+L 400da74,4 hit
+L 400da78,4 hit
+L 400da7c,4 hit
+S 404dc50,4 hit
+S 404dcd0,4 hit
+S 404dd50,4 hit
+S 404ddd0,4 hit
+S 404de50,4 hit
+S 404ded0,4 hit
+S 404df50,4 hit
+S 404dfd0,4 hit
+L 400dae0,4 miss eviction
+L 400dae4,4 hit
+L 400dae8,4 hit
+L 400daec,4 hit
+L 400daf0,4 hit
+L 400daf4,4 hit
+L 400daf8,4 hit
+L 400dafc,4 hit
+S 404dc54,4 hit
+S 404dcd4,4 hit
+S 404dd54,4 hit
+S 404ddd4,4 hit
+S 404de54,4 hit
+S 404ded4,4 hit
+S 404df54,4 hit
+S 404dfd4,4 hit
+L 400db60,4 miss eviction
+L 400db64,4 hit
+L 400db68,4 hit
+L 400db6c,4 hit
+L 400db70,4 hit
+L 400db74,4 hit
+L 400db78,4 hit
+L 400db7c,4 hit
+S 404dc58,4 hit
+S 404dcd8,4 hit
+S 404dd58,4 hit
+S 404ddd8,4 hit
+S 404de58,4 hit
+S 404ded8,4 hit
+S 404df58,4 hit
+S 404dfd8,4 hit
+L 400dbe0,4 miss eviction
+L 400dbe4,4 hit
+L 400dbe8,4 hit
+L 400dbec,4 hit
+L 400dbf0,4 hit
+L 400dbf4,4 hit
+L 400dbf8,4 hit
+L 400dbfc,4 hit
+S 404dc5c,4 hit
+S 404dcdc,4 hit
+S 404dd5c,4 hit
+S 404dddc,4 hit
+S 404de5c,4 hit
+S 404dedc,4 hit
+S 404df5c,4 hit
+S 404dfdc,4 hit
+L 400dc00,4 miss eviction
+L 400dc04,4 hit
+L 400dc08,4 hit
+L 400dc0c,4 hit
+L 400dc10,4 hit
+L 400dc14,4 hit
+L 400dc18,4 hit
+L 400dc1c,4 hit
+S 404d060,4 miss eviction
+S 404d0e0,4 miss eviction
+S 404d160,4 miss eviction
+S 404d1e0,4 miss eviction
+S 404d260,4 miss eviction
+S 404d2e0,4 miss eviction
+S 404d360,4 miss eviction
+S 404d3e0,4 miss eviction
+L 400dc80,4 miss eviction
+L 400dc84,4 hit
+L 400dc88,4 hit
+L 400dc8c,4 hit
+L 400dc90,4 hit
+L 400dc94,4 hit
+L 400dc98,4 hit
+L 400dc9c,4 hit
+S 404d064,4 hit
+S 404d0e4,4 hit
+S 404d164,4 hit
+S 404d1e4,4 hit
+S 404d264,4 hit
+S 404d2e4,4 hit
+S 404d364,4 hit
+S 404d3e4,4 hit
+L 400dd00,4 miss eviction
+L 400dd04,4 hit
+L 400dd08,4 hit
+L 400dd0c,4 hit
+L 400dd10,4 hit
+L 400dd14,4 hit
+L 400dd18,4 hit
+L 400dd1c,4 hit
+S 404d068,4 hit
+S 404d0e8,4 hit
+S 404d168,4 hit
+S 404d1e8,4 hit
+S 404d268,4 hit
+S 404d2e8,4 hit
+S 404d368,4 hit
+S 404d3e8,4 hit
+L 400dd80,4 miss eviction
+L 400dd84,4 hit
+L 400dd88,4 hit
+L 400dd8c,4 hit
+L 400dd90,4 hit
+L 400dd94,4 hit
+L 400dd98,4 hit
+L 400dd9c,4 hit
+S 404d06c,4 hit
+S 404d0ec,4 hit
+S 404d16c,4 hit
+S 404d1ec,4 hit
+S 404d26c,4 hit
+S 404d2ec,4 hit
+S 404d36c,4 hit
+S 404d3ec,4 hit
+L 400de00,4 miss eviction
+L 400de04,4 hit
+L 400de08,4 hit
+L 400de0c,4 hit
+L 400de10,4 hit
+L 400de14,4 hit
+L 400de18,4 hit
+L 400de1c,4 hit
+S 404d070,4 hit
+S 404d0f0,4 hit
+S 404d170,4 hit
+S 404d1f0,4 hit
+S 404d270,4 hit
+S 404d2f0,4 hit
+S 404d370,4 hit
+S 404d3f0,4 hit
+L 400de80,4 miss eviction
+L 400de84,4 hit
+L 400de88,4 hit
+L 400de8c,4 hit
+L 400de90,4 hit
+L 400de94,4 hit
+L 400de98,4 hit
+L 400de9c,4 hit
+S 404d074,4 hit
+S 404d0f4,4 hit
+S 404d174,4 hit
+S 404d1f4,4 hit
+S 404d274,4 hit
+S 404d2f4,4 hit
+S 404d374,4 hit
+S 404d3f4,4 hit
+L 400df00,4 miss eviction
+L 400df04,4 hit
+L 400df08,4 hit
+L 400df0c,4 hit
+L 400df10,4 hit
+L 400df14,4 hit
+L 400df18,4 hit
+L 400df1c,4 hit
+S 404d078,4 hit
+S 404d0f8,4 hit
+S 404d178,4 hit
+S 404d1f8,4 hit
+S 404d278,4 hit
+S 404d2f8,4 hit
+S 404d378,4 hit
+S 404d3f8,4 hit
+L 400df80,4 miss eviction
+L 400df84,4 hit
+L 400df88,4 hit
+L 400df8c,4 hit
+L 400df90,4 hit
+L 400df94,4 hit
+L 400df98,4 hit
+L 400df9c,4 hit
+S 404d07c,4 hit
+S 404d0fc,4 hit
+S 404d17c,4 hit
+S 404d1fc,4 hit
+S 404d27c,4 hit
+S 404d2fc,4 hit
+S 404d37c,4 hit
+S 404d3fc,4 hit
+L 400dc20,4 miss eviction
+L 400dc24,4 hit
+L 400dc28,4 hit
+L 400dc2c,4 hit
+L 400dc30,4 hit
+L 400dc34,4 hit
+L 400dc38,4 hit
+L 400dc3c,4 hit
+S 404d460,4 miss eviction
+S 404d4e0,4 miss eviction
+S 404d560,4 miss eviction
+S 404d5e0,4 miss eviction
+S 404d660,4 miss eviction
+S 404d6e0,4 miss eviction
+S 404d760,4 miss eviction
+S 404d7e0,4 miss eviction
+L 400dca0,4 miss eviction
+L 400dca4,4 hit
+L 400dca8,4 hit
+L 400dcac,4 hit
+L 400dcb0,4 hit
+L 400dcb4,4 hit
+L 400dcb8,4 hit
+L 400dcbc,4 hit
+S 404d464,4 hit
+S 404d4e4,4 hit
+S 404d564,4 hit
+S 404d5e4,4 hit
+S 404d664,4 hit
+S 404d6e4,4 hit
+S 404d764,4 hit
+S 404d7e4,4 hit
+L 400dd20,4 miss eviction
+L 400dd24,4 hit
+L 400dd28,4 hit
+L 400dd2c,4 hit
+L 400dd30,4 hit
+L 400dd34,4 hit
+L 400dd38,4 hit
+L 400dd3c,4 hit
+S 404d468,4 hit
+S 404d4e8,4 hit
+S 404d568,4 hit
+S 404d5e8,4 hit
+S 404d668,4 hit
+S 404d6e8,4 hit
+S 404d768,4 hit
+S 404d7e8,4 hit
+L 400dda0,4 miss eviction
+L 400dda4,4 hit
+L 400dda8,4 hit
+L 400ddac,4 hit
+L 400ddb0,4 hit
+L 400ddb4,4 hit
+L 400ddb8,4 hit
+L 400ddbc,4 hit
+S 404d46c,4 hit
+S 404d4ec,4 hit
+S 404d56c,4 hit
+S 404d5ec,4 hit
+S 404d66c,4 hit
+S 404d6ec,4 hit
+S 404d76c,4 hit
+S 404d7ec,4 hit
+L 400de20,4 miss eviction
+L 400de24,4 hit
+L 400de28,4 hit
+L 400de2c,4 hit
+L 400de30,4 hit
+L 400de34,4 hit
+L 400de38,4 hit
+L 400de3c,4 hit
+S 404d470,4 hit
+S 404d4f0,4 hit
+S 404d570,4 hit
+S 404d5f0,4 hit
+S 404d670,4 hit
+S 404d6f0,4 hit
+S 404d770,4 hit
+S 404d7f0,4 hit
+L 400dea0,4 miss eviction
+L 400dea4,4 hit
+L 400dea8,4 hit
+L 400deac,4 hit
+L 400deb0,4 hit
+L 400deb4,4 hit
+L 400deb8,4 hit
+L 400debc,4 hit
+S 404d474,4 hit
+S 404d4f4,4 hit
+S 404d574,4 hit
+S 404d5f4,4 hit
+S 404d674,4 hit
+S 404d6f4,4 hit
+S 404d774,4 hit
+S 404d7f4,4 hit
+L 400df20,4 miss eviction
+L 400df24,4 hit
+L 400df28,4 hit
+L 400df2c,4 hit
+L 400df30,4 hit
+L 400df34,4 hit
+L 400df38,4 hit
+L 400df3c,4 hit
+S 404d478,4 hit
+S 404d4f8,4 hit
+S 404d578,4 hit
+S 404d5f8,4 hit
+S 404d678,4 hit
+S 404d6f8,4 hit
+S 404d778,4 hit
+S 404d7f8,4 hit
+L 400dfa0,4 miss eviction
+L 400dfa4,4 hit
+L 400dfa8,4 hit
+L 400dfac,4 hit
+L 400dfb0,4 hit
+L 400dfb4,4 hit
+L 400dfb8,4 hit
+L 400dfbc,4 hit
+S 404d47c,4 hit
+S 404d4fc,4 hit
+S 404d57c,4 hit
+S 404d5fc,4 hit
+S 404d67c,4 hit
+S 404d6fc,4 hit
+S 404d77c,4 hit
+S 404d7fc,4 hit
+L 400dc40,4 miss eviction
+L 400dc44,4 hit
+L 400dc48,4 hit
+L 400dc4c,4 hit
+L 400dc50,4 hit
+L 400dc54,4 hit
+L 400dc58,4 hit
+L 400dc5c,4 hit
+S 404d860,4 miss eviction
+S 404d8e0,4 miss eviction
+S 404d960,4 miss eviction
+S 404d9e0,4 miss eviction
+S 404da60,4 miss eviction
+S 404dae0,4 miss eviction
+S 404db60,4 miss eviction
+S 404dbe0,4 miss eviction
+L 400dcc0,4 miss eviction
+L 400dcc4,4 hit
+L 400dcc8,4 hit
+L 400dccc,4 hit
+L 400dcd0,4 hit
+L 400dcd4,4 hit
+L 400dcd8,4 hit
+L 400dcdc,4 hit
+S 404d864,4 hit
+S 404d8e4,4 hit
+S 404d964,4 hit
+S 404d9e4,4 hit
+S 404da64,4 hit
+S 404dae4,4 hit
+S 404db64,4 hit
+S 404dbe4,4 hit
+L 400dd40,4 miss eviction
+L 400dd44,4 hit
+L 400dd48,4 hit
+L 400dd4c,4 hit
+L 400dd50,4 hit
+L 400dd54,4 hit
+L 400dd58,4 hit
+L 400dd5c,4 hit
+S 404d868,4 hit
+S 404d8e8,4 hit
+S 404d968,4 hit
+S 404d9e8,4 hit
+S 404da68,4 hit
+S 404dae8,4 hit
+S 404db68,4 hit
+S 404dbe8,4 hit
+L 400ddc0,4 miss eviction
+L 400ddc4,4 hit
+L 400ddc8,4 hit
+L 400ddcc,4 hit
+L 400ddd0,4 hit
+L 400ddd4,4 hit
+L 400ddd8,4 hit
+L 400dddc,4 hit
+S 404d86c,4 hit
+S 404d8ec,4 hit
+S 404d96c,4 hit
+S 404d9ec,4 hit
+S 404da6c,4 hit
+S 404daec,4 hit
+S 404db6c,4 hit
+S 404dbec,4 hit
+L 400de40,4 miss eviction
+L 400de44,4 hit
+L 400de48,4 hit
+L 400de4c,4 hit
+L 400de50,4 hit
+L 400de54,4 hit
+L 400de58,4 hit
+L 400de5c,4 hit
+S 404d870,4 hit
+S 404d8f0,4 hit
+S 404d970,4 hit
+S 404d9f0,4 hit
+S 404da70,4 hit
+S 404daf0,4 hit
+S 404db70,4 hit
+S 404dbf0,4 hit
+L 400dec0,4 miss eviction
+L 400dec4,4 hit
+L 400dec8,4 hit
+L 400decc,4 hit
+L 400ded0,4 hit
+L 400ded4,4 hit
+L 400ded8,4 hit
+L 400dedc,4 hit
+S 404d874,4 hit
+S 404d8f4,4 hit
+S 404d974,4 hit
+S 404d9f4,4 hit
+S 404da74,4 hit
+S 404daf4,4 hit
+S 404db74,4 hit
+S 404dbf4,4 hit
+L 400df40,4 miss eviction
+L 400df44,4 hit
+L 400df48,4 hit
+L 400df4c,4 hit
+L 400df50,4 hit
+L 400df54,4 hit
+L 400df58,4 hit
+L 400df5c,4 hit
+S 404d878,4 hit
+S 404d8f8,4 hit
+S 404d978,4 hit
+S 404d9f8,4 hit
+S 404da78,4 hit
+S 404daf8,4 hit
+S 404db78,4 hit
+S 404dbf8,4 hit
+L 400dfc0,4 miss eviction
+L 400dfc4,4 hit
+L 400dfc8,4 hit
+L 400dfcc,4 hit
+L 400dfd0,4 hit
+L 400dfd4,4 hit
+L 400dfd8,4 hit
+L 400dfdc,4 hit
+S 404d87c,4 hit
+S 404d8fc,4 hit
+S 404d97c,4 hit
+S 404d9fc,4 hit
+S 404da7c,4 hit
+S 404dafc,4 hit
+S 404db7c,4 hit
+S 404dbfc,4 hit
+L 400dc60,4 miss eviction
+L 400dc64,4 hit
+L 400dc68,4 hit
+L 400dc6c,4 hit
+L 400dc70,4 hit
+L 400dc74,4 hit
+L 400dc78,4 hit
+L 400dc7c,4 hit
+S 404dc60,4 miss eviction
+S 404dce0,4 miss eviction
+S 404dd60,4 miss eviction
+S 404dde0,4 miss eviction
+S 404de60,4 miss eviction
+S 404dee0,4 miss eviction
+S 404df60,4 miss eviction
+S 404dfe0,4 miss eviction
+L 400dce0,4 miss eviction
+L 400dce4,4 hit
+L 400dce8,4 hit
+L 400dcec,4 hit
+L 400dcf0,4 hit
+L 400dcf4,4 hit
+L 400dcf8,4 hit
+L 400dcfc,4 hit
+S 404dc64,4 hit
+S 404dce4,4 miss eviction
+S 404dd64,4 hit
+S 404dde4,4 hit
+S 404de64,4 hit
+S 404dee4,4 hit
+S 404df64,4 hit
+S 404dfe4,4 hit
+L 400dd60,4 miss eviction
+L 400dd64,4 hit
+L 400dd68,4 hit
+L 400dd6c,4 hit
+L 400dd70,4 hit
+L 400dd74,4 hit
+L 400dd78,4 hit
+L 400dd7c,4 hit
+S 404dc68,4 hit
+S 404dce8,4 hit
+S 404dd68,4 miss eviction
+S 404dde8,4 hit
+S 404de68,4 hit
+S 404dee8,4 hit
+S 404df68,4 hit
+S 404dfe8,4 hit
+L 400dde0,4 miss eviction
+L 400dde4,4 hit
+L 400dde8,4 hit
+L 400ddec,4 hit
+L 400ddf0,4 hit
+L 400ddf4,4 hit
+L 400ddf8,4 hit
+L 400ddfc,4 hit
+S 404dc6c,4 hit
+S 404dcec,4 hit
+S 404dd6c,4 hit
+S 404ddec,4 miss eviction
+S 404de6c,4 hit
+S 404deec,4 hit
+S 404df6c,4 hit
+S 404dfec,4 hit
+L 400de60,4 miss eviction
+L 400de64,4 hit
+L 400de68,4 hit
+L 400de6c,4 hit
+L 400de70,4 hit
+L 400de74,4 hit
+L 400de78,4 hit
+L 400de7c,4 hit
+S 404dc70,4 hit
+S 404dcf0,4 hit
+S 404dd70,4 hit
+S 404ddf0,4 hit
+S 404de70,4 miss eviction
+S 404def0,4 hit
+S 404df70,4 hit
+S 404dff0,4 hit
+L 400dee0,4 miss eviction
+L 400dee4,4 hit
+L 400dee8,4 hit
+L 400deec,4 hit
+L 400def0,4 hit
+L 400def4,4 hit
+L 400def8,4 hit
+L 400defc,4 hit
+S 404dc74,4 hit
+S 404dcf4,4 hit
+S 404dd74,4 hit
+S 404ddf4,4 hit
+S 404de74,4 hit
+S 404def4,4 miss eviction
+S 404df74,4 hit
+S 404dff4,4 hit
+L 400df60,4 miss eviction
+L 400df64,4 hit
+L 400df68,4 hit
+L 400df6c,4 hit
+L 400df70,4 hit
+L 400df74,4 hit
+L 400df78,4 hit
+L 400df7c,4 hit
+S 404dc78,4 hit
+S 404dcf8,4 hit
+S 404dd78,4 hit
+S 404ddf8,4 hit
+S 404de78,4 hit
+S 404def8,4 hit
+S 404df78,4 miss eviction
+S 404dff8,4 hit
+L 400dfe0,4 miss eviction
+L 400dfe4,4 hit
+L 400dfe8,4 hit
+L 400dfec,4 hit
+L 400dff0,4 hit
+L 400dff4,4 hit
+L 400dff8,4 hit
+L 400dffc,4 hit
+S 404dc7c,4 hit
+S 404dcfc,4 hit
+S 404dd7c,4 hit
+S 404ddfc,4 hit
+S 404de7c,4 hit
+S 404defc,4 hit
+S 404df7c,4 hit
+S 404dffc,4 miss eviction
+S 400c001,1 miss eviction
+hits:1765 misses:288 evictions:256

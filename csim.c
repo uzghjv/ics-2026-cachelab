@@ -58,8 +58,62 @@ static void usage(const char *prog)
  */
 static void access_cache(uint64_t addr)
 {
-    (void)addr;
-    (void)tick;
+    uint64_t tag;
+    uint64_t set_index;
+    line_t *set;
+    int i;
+
+    /* Extract the set index.  When s == 0 the whole cache is one set. */
+    if (s == 0)
+        set_index = 0;
+    else
+        set_index = (addr >> b) & ((((uint64_t)1) << s) - 1);
+
+    /* With b + s == 64 every address bit is part of the block/set field. */
+    if (b + s >= 64)
+        tag = 0;
+    else
+        tag = addr >> (b + s);
+
+    set = cache + set_index * (size_t)E;
+    tick++;
+
+    /* Hit: update the LRU stamp and return. */
+    for (i = 0; i < E; i++) {
+        if (set[i].valid && set[i].tag == tag) {
+            set[i].last_used = tick;
+            hits++;
+            if (verbose)
+                printf(" hit");
+            return;
+        }
+    }
+
+    /* Miss: use an invalid line if one exists. */
+    misses++;
+    for (i = 0; i < E; i++) {
+        if (!set[i].valid) {
+            set[i].valid = 1;
+            set[i].tag = tag;
+            set[i].last_used = tick;
+            if (verbose)
+                printf(" miss");
+            return;
+        }
+    }
+
+    /* No invalid line: evict the least recently used line. */
+    {
+        int victim = 0;
+        for (i = 1; i < E; i++)
+            if (set[i].last_used < set[victim].last_used)
+                victim = i;
+        set[victim].tag = tag;
+        set[victim].last_used = tick;
+        evictions++;
+        if (verbose)
+            printf(" miss eviction");
+    }
 }
 
 /* replay - run every data access in the trace through the cache */
